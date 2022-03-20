@@ -2,7 +2,7 @@
 
 Here you can get more information about our Service and architecture. 
 The project is structured in:
-1. Home
+1. Introduction
 2. Service 7 Person - Architecture
 3. Business and Class Diagram
 4. Explaining and partition of our project
