@@ -6,5 +6,6 @@ The project is structured in:
 2. Service 7 Person - Architecture
 3. Business and Class Diagram
 4. Explaining and partition of our project
+5. Potential Bugs
 
 
