@@ -11,7 +11,7 @@ The project is structured in:
 * 3.2. Business Diagram Java 2
 * 4.1. Explaining and partition of our project
 * 4.2. Explaning Class Structure of Java 2
-* 5.0 HTTP Request Java 2
+* 5.0. HTTP Request Java 2
 * 6.1. Potential Bugs Java 1
 * 6.2. Potential Bugs Java 2
 
