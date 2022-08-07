@@ -1,5 +1,8 @@
 # Welcome to the WS2021_Java_Team_2_Service_7_Persons wiki!
 
+# We want to give a special thanks to Mr. Micheal Rhöse for the lecture and project consulting in Java 1!
+# We want to give a special thanks to Prof. Dr. Prof. Dr. Steffen Avemarg for the lecture and project consulting in Java 2!
+
 Here you can get more information about our Service and architecture. 
 The project is structured in:
 * 0.1. Changes from Java 1 to Java 2
